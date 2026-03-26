@@ -2,6 +2,8 @@ import gradio as gr
 from sidekick import Sidekick
 
 
+import utils.transport
+import utils.session
 async def setup():
     sidekick = Sidekick()
     await sidekick.setup()
