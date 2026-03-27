@@ -7,6 +7,8 @@ from pypdf import PdfReader
 import gradio as gr
 
 
+import utils.transport
+import utils.session
 load_dotenv(override=True)
 
 def push(text):
