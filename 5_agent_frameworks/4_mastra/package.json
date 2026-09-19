@@ -11,7 +11,7 @@
     "step4": "node --disable-warning=ExperimentalWarning --import tsx step4.ts",
     "step5": "node --disable-warning=ExperimentalWarning --import tsx step5.ts",
     "worker": "node --disable-warning=ExperimentalWarning --import tsx worker.ts",
-    "dev": "node --import tsx scripts/dev.ts"
+    "dev": "node init && node --import tsx scripts/dev.ts"
   },
   "dependencies": {
     "@ai-sdk/openai": "^3.0.71",

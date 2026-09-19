@@ -3,6 +3,8 @@ import gradio as gr
 from demo.ui import create_ui
 from demo.util import css, js
 
+import utils.transport
+import utils.session
 # Gradio 6.14 reads a Starlette status constant that newer Starlette has renamed, so it warns on
 # every request. Silence that upstream deprecation so the dashboard console stays clean.
 warnings.filterwarnings("ignore", message=".*HTTP_422_UNPROCESSABLE_ENTITY.*")
